@@ -6,11 +6,11 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { ScrollToTop } from './components/ScrollToTop';
 import { Navbar } from './components/layout/Navbar';
-import { Footer } from './components/layout/Footer';
+import { Footer } from './components/Footer';
 import { Home } from './pages/Home';
 import { About } from './pages/About';
 import { Services } from './pages/Services';
-import { Booking } from './pages/Booking';
+import { Booking } from './components/layout/Booking';
 import { Contact } from './pages/Contact';
 import { Portal } from './pages/Portal';
 

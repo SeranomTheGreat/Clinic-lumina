@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { Menu, X, ChevronRight } from 'lucide-react';
-import { cn } from '../../lib/utils';
+import { cn } from './utils';
 
 const navLinks = [
   { name: 'Home', path: '/' },

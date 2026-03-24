@@ -3,7 +3,7 @@ import { useForm } from 'react-hook-form';
 import { useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import { Calendar, Clock, User, Mail, Phone, CheckCircle2, ChevronDown } from 'lucide-react';
-import { cn } from '../lib/utils';
+import { cn } from './utils';
 
 type BookingFormData = {
   service: string;

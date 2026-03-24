@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { User, Calendar, Clock, FileText, Settings, LogOut, ChevronRight } from 'lucide-react';
-import { cn } from '../lib/utils';
+import { cn } from '../components/layout/utils';
 
 const upcomingAppointments = [
   {

@@ -1,7 +1,7 @@
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Star, Shield, Clock, HeartPulse } from 'lucide-react';
-import { cn } from '../lib/utils';
+import { cn } from '../components/layout/utils';
 
 const services = [
   {
